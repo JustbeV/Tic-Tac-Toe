@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tic Tac Toe Game
+
+A simple Tic Tac Toe game built with Next.js, React, TypeScript, and Tailwind CSS.
+
+The app lets two players take turns placing `X` and `O` on a 3x3 board. It detects wins across rows, columns, and diagonals, handles draw games, and includes a reset button after the game ends.
+
+## Features
+
+- Two-player Tic Tac Toe gameplay
+- Current turn display
+- Winner detection
+- Draw detection
+- Play Again reset button
+- Custom app icon from `public/tic-tac-toe.png`
+- Built with the Next.js App Router
+
+## Tech Stack
+
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS 4
+
+## Project Structure
+
+```text
+src/
+  app/
+    globals.css
+    layout.tsx
+    page.tsx
+  components/
+    Header.tsx
+    TicTacToe.tsx
+public/
+  tic-tac-toe.png
+```
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+On Windows PowerShell, if `npm run dev` is blocked by the script execution policy, use:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm.cmd run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open the app in your browser:
 
-## Learn More
+```text
+http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Runs the development server with Turbopack.
 
-## Deploy on Vercel
+```bash
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Creates a production build.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run start
+```
+
+Starts the production server after building.
+
+```bash
+npm run lint
+```
+
+Runs the configured lint command.
+
+## Main Files
+
+- `src/app/page.tsx` renders the page using the header and game components.
+- `src/app/layout.tsx` defines app metadata, fonts, global CSS, and the app icon.
+- `src/components/Header.tsx` displays the page header.
+- `src/components/TicTacToe.tsx` contains the game state, turn logic, win detection, draw detection, and reset behavior.
+- `src/app/globals.css` contains global styles and Tailwind setup.
+
+## Build Check
+
+To confirm the project is working:
+
+```bash
+npm.cmd run build
+```
+
+The build should complete successfully.
